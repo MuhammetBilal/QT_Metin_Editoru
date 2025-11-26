@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-ab993800d6a3eaeb343a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "calisma3_dosyaKaydet",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "calisma3_dosyaKaydet::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calisma3_dosyaKaydet-Debug-412de0cab1d70a0788a0.json",
+					"name" : "calisma3_dosyaKaydet",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calisma3_dosyaKaydet_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calisma3_dosyaKaydet_autogen-Debug-14273504e76e1a897fc8.json",
+					"name" : "calisma3_dosyaKaydet_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calisma3_dosyaKaydet_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calisma3_dosyaKaydet_autogen_timestamp_deps-Debug-8540123e7c3cf33c7264.json",
+					"name" : "calisma3_dosyaKaydet_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug",
+		"source" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

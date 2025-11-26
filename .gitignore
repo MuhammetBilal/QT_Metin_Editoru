@@ -1,0 +1,15 @@
+# Qt/C++ dosyaları
+*.o
+*.obj
+*.exe
+*.dll
+*.app
+
+# Qt Creator'a özel ayarlar
+*.pro.user
+*.pro.user.*
+
+# Derleme klasörleri
+build-*
+debug/
+release/

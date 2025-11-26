@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QTextEdit" name="textEdit"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu_Dosya">
+    <property name="title">
+     <string>&amp;Dosya</string>
+    </property>
+    <addaction name="action_A_2"/>
+    <addaction name="action_Kaydet"/>
+    <addaction name="action_Farkl_Kaydet"/>
+    <addaction name="separator"/>
+    <addaction name="action_leri"/>
+    <addaction name="action_Geri"/>
+   </widget>
+   <addaction name="menu_Dosya"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonIconOnly</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="separator"/>
+   <addaction name="action_A_2"/>
+   <addaction name="action_Kaydet"/>
+   <addaction name="action_Farkl_Kaydet"/>
+   <addaction name="action_Geri"/>
+   <addaction name="action_leri"/>
+  </widget>
+  <action name="action_A_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/Ac.png</normaloff>images/Ac.png</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;Aç</string>
+   </property>
+   <property name="autoRepeat">
+    <bool>true</bool>
+   </property>
+  </action>
+  <action name="action_Kaydet">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/Kaydet.jpg</normaloff>images/Kaydet.jpg</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;Kaydet</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+S</string>
+   </property>
+  </action>
+  <action name="action_Farkl_Kaydet">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/farkliKaydet.jpg</normaloff>images/farkliKaydet.jpg</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;Farklı Kaydet</string>
+   </property>
+  </action>
+  <action name="action_leri">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/ileri.png</normaloff>images/ileri.png</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;İleri</string>
+   </property>
+  </action>
+  <action name="action_Geri">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/geri.png</normaloff>images/geri.png</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;Geri</string>
+   </property>
+  </action>
+  <action name="actionResim_Ekle">
+   <property name="text">
+    <string>Resim Ekle</string>
+   </property>
+  </action>
+  <action name="actionResmi_Kald_r">
+   <property name="text">
+    <string>Resmi Kaldır</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

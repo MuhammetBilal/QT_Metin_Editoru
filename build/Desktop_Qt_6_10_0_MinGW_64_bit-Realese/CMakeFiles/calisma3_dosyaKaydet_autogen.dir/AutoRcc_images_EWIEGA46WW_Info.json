@@ -1,0 +1,37 @@
+{
+	"BUILD_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese/calisma3_dosyaKaydet_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet",
+	"CMAKE_SOURCE_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese/calisma3_dosyaKaydet_autogen/include",
+	"INPUTS" : 
+	[
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/geri.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/sil.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/connect_icon.jpg",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/ileri.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/kopyala.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/farkliKaydet.jpg",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/Kaydet.jpg",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/katip.jpg",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/Ac.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/yapistir.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/disconnect_icon.jpg",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/yeni.png",
+		"C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images/ekle.png"
+	],
+	"LOCK_FILE" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese/CMakeFiles/calisma3_dosyaKaydet_autogen.dir/AutoRcc_images_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "images" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_images.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.10.0/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/build/Desktop_Qt_6_10_0_MinGW_64_bit-Realese/CMakeFiles/calisma3_dosyaKaydet_autogen.dir/AutoRcc_images_EWIEGA46WW_Used.txt",
+	"SOURCE" : "C:/Users/yazilimci20/OneDrive/Belgeler/GorselProgramlama/calisma3_dosyaKaydet/calisma3_dosyaKaydet/images.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
